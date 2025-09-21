@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>National Body - All India Maurya Mahasabha</title>
+    <link rel="icon" href="images/logoabmmspng.png" type="image/png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/modern-ui.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-modern fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logoabmmspng.png" alt="Logo" width="40" class="me-5 rounded-circle">
+          <span style="font-size:1.4rem;">अखिल भारतीय मौर्य महासभा</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html" data-translate-key="home">मुखपृष्ठ</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-translate-key="about">हमारे बारे में</a></li>
+            <li class="nav-item"><a class="nav-link active" href="nationalbody.html" data-translate-key="national">राष्ट्रीय संगठन</a></li>
+            <li class="nav-item"><a class="nav-link" href="statebody.html" data-translate-key="state">राज्य संगठन</a></li>
+            <li class="nav-item"><a class="nav-link" href="districtbody.html" data-translate-key="district">जिला संगठन</a></li>
+            <!-- <li class="nav-item"><a class="nav-link" href="blog.html" data-translate-key="blog">ब्लॉग</a></li> -->
+            <li class="nav-item"><a class="nav-link" href="contact.html" data-translate-key="contact">संपर्क करें</a></li>
+            <!-- <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-translate-key="language">
+                Language
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#" onclick="changeLanguage('en')">English</a></li>
+                <li><a class="dropdown-item" href="#" onclick="changeLanguage('hi')">हिंदी</a></li>
+              </ul>
+            </li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-modern">
+      <div class="hero-bg-image"></div>
+      <div class="container">
+        <!-- <div class="hero-content" data-aos="fade-up">
+          <h1>National Body</h1>
+          <p class="lead mb-4" style="color: var(--green); font-weight: 600;">Meet the leaders of All India Maurya Mahasabha</p>
+        </div> -->
+      </div>
+    </section>
+
+    <!-- National Body Members Section -->
+    <section class="py-5 mt-5">
+      <div class="container">
+        <div class="row mb-4 align-items-center">
+          <div class="col-md-6" data-aos="fade-right">
+            <h2 class="section-heading">National Body Members</h2>
+            <p class="lead">Our dedicated team working for the community</p>
+          </div>
+          <div class="col-md-6" data-aos="fade-left">
+            <div class="card-modern p-2">
+              <div class="input-group">
+                <input type="text" id="memberSearch" class="form-control" placeholder="Search members by name..." aria-label="Search members">
+                <button class="btn btn-modern btn-saffron" type="button" id="searchButton">
+                  <i class="fas fa-search"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row g-4 justify-content-center" id="membersContainer" data-aos="fade-up">
+          <!-- Member cards will be loaded here by JavaScript -->
+        </div>
+        
+        <!-- Pagination -->
+        <nav aria-label="Members pagination" class="mt-5">
+          <ul class="pagination justify-content-center" id="pagination">
+            <!-- Pagination will be generated by JavaScript -->
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h4 class="text-white mb-4">अखिल भारतीय मौर्य महासभा</h4>
+            <p>सामुदायिक सशक्तिकरण और सामाजिक विकास के माध्यम से एक मजबूत, एकजुट भारत का निर्माण।</p>
+          </div>
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h4 class="text-white mb-4">त्वरित लिंक</h4>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white">मुखपृष्ठ</a></li>
+              <li><a href="about.html" class="text-white">हमारे बारे में</a></li>
+              <li><a href="nationalbody.html" class="text-white">राष्ट्रीय संगठन</a></li>
+              <li><a href="contact.html" class="text-white">संपर्क करें</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h4 class="text-white mb-4">हमसे संपर्क करें</h4>
+            <ul class="list-unstyled">
+              <li><i class="fas fa-map-marker-alt me-2"></i> 667/6 मंडावली, फाजलपुर, दिल्ली, 110092</li>
+              <li><i class="fas fa-phone me-2"></i> +91 9350534921</li>
+              <li><i class="fas fa-envelope me-2"></i> abmms563@gmail.com</li>
+            </ul>
+            <div class="social-icons mt-3">
+              <a href="https://www.facebook.com/abmms563" target="_blank" rel="noopener noreferrer" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://twitter.com/abmms563" target="_blank" rel="noopener noreferrer" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/abmms563" target="_blank" rel="noopener noreferrer" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@abmms563" target="_blank" rel="noopener noreferrer" class="text-white"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="mt-4 mb-4" style="border-color: rgba(255,255,255,0.2);">
+        <p class="text-center mb-0">&copy; 2025 अखिल भारतीय मौर्य महासभा. सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="scrollToTop()" id="scrollTop" title="Go to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" style="display: none;"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/language-switcher.js"></script>
+    <script src="js/modern-ui.js"></script>
+
+    <script>
+    // Members data with image paths and contact numbers
+    const members = [
+        {id: 1, name: "Ajay Maurya", position: "President", bio: "Visionary leader with 20+ years of experience in social work.", gender: "male", image: "images/AjayMaurya.jpeg", phone: "+91 98765 43210", email: "president@mauryamahasabha.org"},
+        {id: 2, name: "Sunita Sharma", position: "Vice President", bio: "Passionate about community development and empowerment.", gender: "female", image: null, phone: "+91 98765 43211", email: "vicepresident@mauryamahasabha.org"},
+        {id: 3, name: "Amit Singh", position: "General Secretary", bio: "Expert in organizational management and outreach.", gender: "male", image: "images/members/amit-singh.jpg", phone: "+91 98765 43212", email: "secretary@mauryamahasabha.org"},
+        {id: 4, name: "Priya Verma", position: "Treasurer", bio: "Financial strategist ensuring transparency and growth.", gender: "female", image: null, phone: "+91 98765 43213", email: "treasurer@mauryamahasabha.org"},
+        {id: 5, name: "Vikas Yadav", position: "Joint Secretary", bio: "Dedicated to efficient administration and teamwork.", gender: "male", image: "images/members/vikas-yadav.jpg", phone: "+91 98765 43214", email: "jointsecretary@mauryamahasabha.org"},
+        {id: 6, name: "Meena Gupta", position: "Executive Member", bio: "Focused on policy implementation and outreach.", gender: "female", image: "images/members/meena-gupta.jpg", phone: "+91 98765 43215", email: "meena.gupta@mauryamahasabha.org"},
+        {id: 7, name: "Suresh Patel", position: "Executive Member", bio: "Active in grassroots mobilization and support.", gender: "male", image: "images/members/suresh-patel.jpg", phone: "+91 98765 43216", email: "suresh.patel@mauryamahasabha.org"},
+        {id: 8, name: "Anita Chauhan", position: "Executive Member", bio: "Promoting education and women empowerment.", gender: "female", image: "images/members/anita-chauhan.jpg", phone: "+91 98765 43217", email: "anita.chauhan@mauryamahasabha.org"},
+        {id: 9, name: "Ravi Maurya", position: "Executive Member", bio: "Community organizer and event coordinator.", gender: "male", image: "images/members/ravi-maurya.jpg", phone: "+91 98765 43218", email: "ravi.maurya@mauryamahasabha.org"},
+        {id: 10, name: "Kavita Singh", position: "Executive Member", bio: "Social activist and youth mentor.", gender: "female", image: "images/members/kavita-singh.jpg", phone: "+91 98765 43219", email: "kavita.singh@mauryamahasabha.org"},
+        {id: 11, name: "Deepak Maurya", position: "Executive Member", bio: "Focused on digital outreach and innovation.", gender: "male", image: "images/members/deepak-maurya.jpg", phone: "+91 98765 43220", email: "deepak.maurya@mauryamahasabha.org"},
+        {id: 12, name: "Neha Maurya", position: "Executive Member", bio: "Advocate for women's rights and education.", gender: "female", image: "images/members/neha-maurya.jpg", phone: "+91 98765 43221", email: "neha.maurya@mauryamahasabha.org"},
+        {id: 13, name: "Nitin Maurya", position: "Executive Member", bio: "Experienced in logistics and event planning.", gender: "male", image: "images/members/nitin-maurya.jpg", phone: "+91 98765 43222", email: "nitin.maurya@mauryamahasabha.org"},
+        {id: 14, name: "Poonam Maurya", position: "Executive Member", bio: "Community health and wellness advocate.", gender: "female", image: "images/members/poonam-maurya.jpg", phone: "+91 98765 43223", email: "poonam.maurya@mauryamahasabha.org"},
+        {id: 15, name: "Sanjay Maurya", position: "Executive Member", bio: "Grassroots leader and motivator.", gender: "male", image: "images/members/sanjay-maurya.jpg", phone: "+91 98765 43224", email: "sanjay.maurya@mauryamahasabha.org"},
+        {id: 16, name: "Shalini Maurya", position: "Executive Member", bio: "Youth leader and social media strategist.", gender: "female", image: "images/members/shalini-maurya.jpg", phone: "+91 98765 43225", email: "shalini.maurya@mauryamahasabha.org"},
+        {id: 17, name: "Vivek Maurya", position: "Executive Member", bio: "IT specialist and community volunteer.", gender: "male", image: "images/members/vivek-maurya.jpg", phone: "+91 98765 43226", email: "vivek.maurya@mauryamahasabha.org"},
+        {id: 18, name: "Ritu Maurya", position: "Executive Member", bio: "Women's empowerment and education advocate.", gender: "female", image: "images/members/ritu-maurya.jpg", phone: "+91 98765 43227", email: "ritu.maurya@mauryamahasabha.org"},
+        {id: 19, name: "Arvind Maurya", position: "Executive Member", bio: "Experienced in membership drives and events.", gender: "male", image: "images/members/arvind-maurya.jpg", phone: "+91 98765 43228", email: "arvind.maurya@mauryamahasabha.org"},
+        {id: 20, name: "Anjali Maurya", position: "Executive Member", bio: "Grassroots organizer and mentor for youth.", gender: "female", image: "images/members/anjali-maurya.jpg", phone: "+91 98765 43229", email: "anjali.maurya@mauryamahasabha.org"}
+    ];
+
+    // Fallback images if custom images don't exist
+    function getMemberImage(member) {
+        if (member.image) {
+            return member.image;
+        }
+        return `https://randomuser.me/api/portraits/${member.gender}/${member.id + 10}.jpg`;
+    }
+
+    // Configuration
+    const membersPerPage = 8;
+    let currentPage = 1;
+    let filteredMembers = [...members];
+
+    // DOM elements
+    const membersContainer = document.getElementById('membersContainer');
+    const paginationElement = document.getElementById('pagination');
+    const searchInput = document.getElementById('memberSearch');
+    const searchButton = document.getElementById('searchButton');
+
+    // Display members
+    // Display members
+    function displayMembers(page = 1) {
+        currentPage = page;
+        const startIndex = (page - 1) * membersPerPage;
+        const endIndex = startIndex + membersPerPage;
+        const paginatedMembers = filteredMembers.slice(startIndex, endIndex);
+        
+        membersContainer.innerHTML = paginatedMembers.map(member => {
+            // Generate a default image URL with better styling
+            const defaultImage = `https://ui-avatars.com/api/?name=${encodeURIComponent(member.name)}&background=6a11cb&color=fff&size=256&bold=true&font-size=0.33`;
+            const memberImage = member.image || defaultImage;
+            
+            // Truncate bio if it's too long
+            const truncatedBio = member.bio.length > 80 ? member.bio.substring(0, 80) + '...' : member.bio;
+            
+            return `
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="${(member.id % 8) * 100}">
+                    <div class="member-card-modern">
+                        <div class="member-img-container">
+                            <img src="${memberImage}" class="member-img" alt="${member.name}" onerror="this.onerror=null;this.src='${defaultImage}'">
+                            <div class="member-bio-overlay">
+                                <span>${member.bio.substring(0, 150)}${member.bio.length > 150 ? '...' : ''}</span>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <h3 class="member-name">${member.name}</h3>
+                            <p class="member-position">${member.position}</p>
+                            <div class="member-contact">
+                                <a href="tel:${member.phone.replace(/\s+/g, '')}" class="btn"><i class="fas fa-phone"></i></a>
+                                <a href="mailto:${member.email}" class="btn"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join('');
+        
+        setupPagination(filteredMembers.length);
+    }
+
+    // Setup pagination
+    function setupPagination(totalMembers) {
+        const pageCount = Math.ceil(totalMembers / membersPerPage);
+        paginationElement.innerHTML = '';
+        
+        if (pageCount <= 1) return;
+        
+        // Previous button
+        paginationElement.innerHTML += `
+            <li class="page-item ${currentPage === 1 ? 'disabled' : ''}">
+                <a class="page-link" href="#" aria-label="Previous" onclick="changePage(${currentPage - 1})">
+                    <span aria-hidden="true">&laquo;</span>
+                </a>
+            </li>
+        `;
+        
+        // Page numbers
+        for (let i = 1; i <= pageCount; i++) {
+            paginationElement.innerHTML += `
+                <li class="page-item ${i === currentPage ? 'active' : ''}">
+                    <a class="page-link" href="#" onclick="changePage(${i})">${i}</a>
+                </li>
+            `;
+        }
+        
+        // Next button
+        paginationElement.innerHTML += `
+            <li class="page-item ${currentPage === pageCount ? 'disabled' : ''}">
+                <a class="page-link" href="#" aria-label="Next" onclick="changePage(${currentPage + 1})">
+                    <span aria-hidden="true">&raquo;</span>
+                </a>
+            </li>
+        `;
+    }
+
+    // Change page
+    function changePage(page) {
+        if (page < 1 || page > Math.ceil(filteredMembers.length / membersPerPage)) return;
+        displayMembers(page);
+        window.scrollTo({top: document.querySelector('.section-heading').offsetTop - 100, behavior: 'smooth'});
+    }
+
+    // Search members
+    function searchMembers() {
+        const searchTerm = searchInput.value.toLowerCase();
+        filteredMembers = members.filter(member => 
+            member.name.toLowerCase().includes(searchTerm) || 
+            member.position.toLowerCase().includes(searchTerm) ||
+            member.bio.toLowerCase().includes(searchTerm) ||
+            member.phone.toLowerCase().includes(searchTerm) ||
+            member.email.toLowerCase().includes(searchTerm)
+        );
+        displayMembers(1);
+    }
+
+    // Event listeners
+    searchInput.addEventListener('keyup', (e) => {
+        if (e.key === 'Enter') searchMembers();
+    });
+    searchButton.addEventListener('click', searchMembers);
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', function() {
+        displayMembers();
+    });
+    </script>
+  </body>
+</html>

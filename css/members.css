@@ -1,0 +1,134 @@
+/* Member Cards Styling */
+.member-card {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.member-card .card-header {
+    border-bottom: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.member-card .card-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+}
+
+.member-avatar {
+    flex-shrink: 0;
+}
+
+.member-avatar i {
+    transition: transform 0.3s ease;
+}
+
+.member-card:hover .member-avatar i {
+    transform: scale(1.1);
+}
+
+/* Custom Button Styles */
+.btn-outline-saffron {
+    color: var(--saffron);
+    border-color: var(--saffron);
+}
+
+.btn-outline-saffron:hover {
+    background-color: var(--saffron);
+    color: white;
+}
+
+.btn-outline-green {
+    color: var(--green);
+    border-color: var(--green);
+}
+
+.btn-outline-green:hover {
+    background-color: var(--green);
+    color: white;
+}
+
+.btn-outline-blue {
+    color: var(--blue);
+    border-color: var(--blue);
+}
+
+.btn-outline-blue:hover {
+    background-color: var(--blue);
+    color: white;
+}
+
+/* Custom Background Colors */
+.bg-saffron { background-color: var(--saffron) !important; }
+.bg-saffron-light { background-color: var(--saffron-light) !important; }
+.bg-saffron-dark { background-color: var(--saffron-dark) !important; }
+.bg-green { background-color: var(--green) !important; }
+.bg-green-light { background-color: var(--green-light) !important; }
+.bg-green-dark { background-color: var(--green-dark) !important; }
+.bg-blue { background-color: var(--blue) !important; }
+.bg-blue-light { background-color: var(--blue-light) !important; }
+.bg-blue-dark { background-color: var(--blue-dark) !important; }
+
+/* Text Colors */
+.text-saffron { color: var(--saffron) !important; }
+.text-saffron-light { color: var(--saffron-light) !important; }
+.text-saffron-dark { color: var(--saffron-dark) !important; }
+.text-green { color: var(--green) !important; }
+.text-green-light { color: var(--green-light) !important; }
+.text-green-dark { color: var(--green-dark) !important; }
+.text-blue { color: var(--blue) !important; }
+.text-blue-light { color: var(--blue-light) !important; }
+.text-blue-dark { color: var(--blue-dark) !important; }
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+    .member-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .member-avatar {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .member-avatar i {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Animation for cards */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.member-card {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+}
+
+/* Add delay for each card */
+.member-card:nth-child(1) { animation-delay: 0.1s; }
+.member-card:nth-child(2) { animation-delay: 0.2s; }
+.member-card:nth-child(3) { animation-delay: 0.3s; }
+.member-card:nth-child(4) { animation-delay: 0.4s; }
+.member-card:nth-child(5) { animation-delay: 0.5s; }
+.member-card:nth-child(6) { animation-delay: 0.6s; }
+.member-card:nth-child(7) { animation-delay: 0.7s; }
