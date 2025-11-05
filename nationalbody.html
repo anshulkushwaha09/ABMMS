@@ -16,6 +16,8 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/modern-ui.css" />
+    <link rel="stylesheet" href="css/members.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   </head>
@@ -32,8 +34,10 @@
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
-          <span class="navbar-toggler-icon"></span>
+          <span class="navbar-toggler-icon"><span></span></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
@@ -42,7 +46,7 @@
             <li class="nav-item"><a class="nav-link active" href="nationalbody.html" data-translate-key="national">राष्ट्रीय संगठन</a></li>
             <li class="nav-item"><a class="nav-link" href="statebody.html" data-translate-key="state">राज्य संगठन</a></li>
             <li class="nav-item"><a class="nav-link" href="districtbody.html" data-translate-key="district">जिला संगठन</a></li>
-            <!-- <li class="nav-item"><a class="nav-link" href="blog.html" data-translate-key="blog">ब्लॉग</a></li> -->
+            <li class="nav-item"><a class="nav-link" href="blog.html" data-translate-key="blog">ब्लॉग</a></li>
             <li class="nav-item"><a class="nav-link" href="contact.html" data-translate-key="contact">संपर्क करें</a></li>
             <!-- <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-translate-key="language">
@@ -159,27 +163,31 @@
     <script>
     // Members data with image paths and contact numbers
     const members = [
-        {id: 1, name: "Ajay Maurya", position: "President", bio: "Visionary leader with 20+ years of experience in social work.", gender: "male", image: "images/AjayMaurya.jpeg", phone: "+91 98765 43210", email: "president@mauryamahasabha.org"},
-        {id: 2, name: "Sunita Sharma", position: "Vice President", bio: "Passionate about community development and empowerment.", gender: "female", image: null, phone: "+91 98765 43211", email: "vicepresident@mauryamahasabha.org"},
-        {id: 3, name: "Amit Singh", position: "General Secretary", bio: "Expert in organizational management and outreach.", gender: "male", image: "images/members/amit-singh.jpg", phone: "+91 98765 43212", email: "secretary@mauryamahasabha.org"},
-        {id: 4, name: "Priya Verma", position: "Treasurer", bio: "Financial strategist ensuring transparency and growth.", gender: "female", image: null, phone: "+91 98765 43213", email: "treasurer@mauryamahasabha.org"},
-        {id: 5, name: "Vikas Yadav", position: "Joint Secretary", bio: "Dedicated to efficient administration and teamwork.", gender: "male", image: "images/members/vikas-yadav.jpg", phone: "+91 98765 43214", email: "jointsecretary@mauryamahasabha.org"},
-        {id: 6, name: "Meena Gupta", position: "Executive Member", bio: "Focused on policy implementation and outreach.", gender: "female", image: "images/members/meena-gupta.jpg", phone: "+91 98765 43215", email: "meena.gupta@mauryamahasabha.org"},
-        {id: 7, name: "Suresh Patel", position: "Executive Member", bio: "Active in grassroots mobilization and support.", gender: "male", image: "images/members/suresh-patel.jpg", phone: "+91 98765 43216", email: "suresh.patel@mauryamahasabha.org"},
-        {id: 8, name: "Anita Chauhan", position: "Executive Member", bio: "Promoting education and women empowerment.", gender: "female", image: "images/members/anita-chauhan.jpg", phone: "+91 98765 43217", email: "anita.chauhan@mauryamahasabha.org"},
-        {id: 9, name: "Ravi Maurya", position: "Executive Member", bio: "Community organizer and event coordinator.", gender: "male", image: "images/members/ravi-maurya.jpg", phone: "+91 98765 43218", email: "ravi.maurya@mauryamahasabha.org"},
-        {id: 10, name: "Kavita Singh", position: "Executive Member", bio: "Social activist and youth mentor.", gender: "female", image: "images/members/kavita-singh.jpg", phone: "+91 98765 43219", email: "kavita.singh@mauryamahasabha.org"},
-        {id: 11, name: "Deepak Maurya", position: "Executive Member", bio: "Focused on digital outreach and innovation.", gender: "male", image: "images/members/deepak-maurya.jpg", phone: "+91 98765 43220", email: "deepak.maurya@mauryamahasabha.org"},
-        {id: 12, name: "Neha Maurya", position: "Executive Member", bio: "Advocate for women's rights and education.", gender: "female", image: "images/members/neha-maurya.jpg", phone: "+91 98765 43221", email: "neha.maurya@mauryamahasabha.org"},
-        {id: 13, name: "Nitin Maurya", position: "Executive Member", bio: "Experienced in logistics and event planning.", gender: "male", image: "images/members/nitin-maurya.jpg", phone: "+91 98765 43222", email: "nitin.maurya@mauryamahasabha.org"},
-        {id: 14, name: "Poonam Maurya", position: "Executive Member", bio: "Community health and wellness advocate.", gender: "female", image: "images/members/poonam-maurya.jpg", phone: "+91 98765 43223", email: "poonam.maurya@mauryamahasabha.org"},
-        {id: 15, name: "Sanjay Maurya", position: "Executive Member", bio: "Grassroots leader and motivator.", gender: "male", image: "images/members/sanjay-maurya.jpg", phone: "+91 98765 43224", email: "sanjay.maurya@mauryamahasabha.org"},
-        {id: 16, name: "Shalini Maurya", position: "Executive Member", bio: "Youth leader and social media strategist.", gender: "female", image: "images/members/shalini-maurya.jpg", phone: "+91 98765 43225", email: "shalini.maurya@mauryamahasabha.org"},
-        {id: 17, name: "Vivek Maurya", position: "Executive Member", bio: "IT specialist and community volunteer.", gender: "male", image: "images/members/vivek-maurya.jpg", phone: "+91 98765 43226", email: "vivek.maurya@mauryamahasabha.org"},
-        {id: 18, name: "Ritu Maurya", position: "Executive Member", bio: "Women's empowerment and education advocate.", gender: "female", image: "images/members/ritu-maurya.jpg", phone: "+91 98765 43227", email: "ritu.maurya@mauryamahasabha.org"},
-        {id: 19, name: "Arvind Maurya", position: "Executive Member", bio: "Experienced in membership drives and events.", gender: "male", image: "images/members/arvind-maurya.jpg", phone: "+91 98765 43228", email: "arvind.maurya@mauryamahasabha.org"},
-        {id: 20, name: "Anjali Maurya", position: "Executive Member", bio: "Grassroots organizer and mentor for youth.", gender: "female", image: "images/members/anjali-maurya.jpg", phone: "+91 98765 43229", email: "anjali.maurya@mauryamahasabha.org"}
-    ];
+  {id: 1, name: "श्री अजय मोर्य", fatherName: "श्री वासुदेव मोर्य जी", place: "दिल्ली", position: "राष्ट्रीय अध्यक्ष", bio: "समाज सेवा में सक्रिय और दूरदर्शी नेतृत्व।", gender: "male", image: "images/AjayMaurya.jpeg", phone: "+91 98765 43001", email: "ajaymaurya@mauryamahasabha.org"},
+  {id: 2, name: "श्री शैलेन्द्र शाक्य जी", fatherName: "श्री ताराचंद शाक्य जी", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय महासचिव", bio: `प्रिय समाज के साथियों,<br>!!!नमो बुद्धाय!!!<br><br>हमारा समाज हमेशा धम्म, ज्ञान और अहिंसा के मार्ग पर चलने की परंपरा में विश्वास करता आया है। तथागत बुद्ध ने हमें यह सिखाया कि समाज की सच्ची शक्ति उसके सदस्यों की एकजुटता, सहिष्णुता और करुणा में निहित है। आज, जब समाज अनेक सामाजिक, आर्थिक और सांस्कृतिक चुनौतियों का सामना कर रहा है, तब हमारी ज़िम्मेदारी है कि हम इन मूल्यों को अपनाकर समाज को और सशक्त बनाएं।<br><br>हमारा उद्देश्य केवल व्यक्तिगत लाभ नहीं, बल्कि समाज के हर सदस्य का उत्थान, समान अवसर और सम्मान सुनिश्चित करना होना चाहिए। हमें अपने मतभेदों को भुलाकर समानता, भाईचारा और सहयोग के सूत्र में बंधना होगा।<br><br><strong>आइए, हम सब मिलकर:</strong><ul><li>समाज के युवाओं में शिक्षा और नैतिक मूल्य फैलाएँ।</li><li>कमजोर और वंचित वर्गों को सशक्त बनाने के लिए प्रयास करें।</li><li>अपने भीतर करुणा, संयम और अहिंसा के आदर्शों को अपनाएँ।</li></ul>जब हम एकजुट होंगे, तभी हम समाज के हर क्षेत्र में प्रगति, सम्मान और सामाजिक न्याय सुनिश्चित कर सकते हैं। एकजुटता ही हमारी शक्ति है, और इसी शक्ति से हम अपने समाज को गौरवपूर्ण, जागरूक और सशक्त बना सकते हैं।<br><br>आइए, अखिल भारतीय मौर्य महासभा से जुड़कर तथागत बुद्ध के आदर्शों को जीवन में उतारें और समाज को नई दिशा और नई शक्ति दें।<br><br><strong>शैलेंद्र शाक्य (राष्ट्रीय महासचिव)</strong><br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "male", image: "images/ShailendraShakya.png", phone: "+91 98765 43002", email: "shailendra@mauryamahasabha.org"},
+  {id: 3, name: "श्री राजेन्द्र कुशवाहा", fatherName: "श्री प्रेम सिंह", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय कोषाध्यक्ष", bio: `प्रिय बंधुओं और बहनों, सादर वंदन।<br><br>राष्ट्रीय कोषाध्यक्ष के रूप में मैं यह स्पष्ट संदेश देना चाहता हूँ कि समाज का प्रत्येक सहयोग, प्रत्येक दान और प्रत्येक संसाधन — पूर्ण पारदर्शिता और जवाबदेही के साथ केवल समाजहित में उपयोग किया जाएगा। हमारा लक्ष्य है:<br><br><ul><li>शिक्षा सहायता और छात्रवृत्ति को मजबूत करना</li><li>संगठन विस्तार के लिए संरचनात्मक व्यवस्था बनाना</li><li>जरूरतमंद परिवारों की समयबद्ध सहायता</li><li>युवा और महिला वर्ग की सक्रिय भागीदारी</li><li>प्रत्येक स्तर पर वित्तीय पारदर्शिता और सामाजिक विश्वास</li></ul><br>हम सभी मतभेदों से ऊपर उठकर, समाज को प्रथम और व्यक्ति से अधिक संगठन की भावना अपनाएँ।<br>आज हम यदि एकजुट हो जाएँ, तो आने वाली पीढ़ियों के लिए एक सशक्त, शिक्षित और स्वाभिमानी मौर्य समाज निर्मित कर सकते हैं।<br><br>आइए, हम सब एक स्वर में संकल्प लें—<br><strong>“शिक्षित, संगठित और सशक्त मौर्य समाज”</strong><br><br>आओ अखिल भारतीय मौर्य महासभा से जुड़कर समाज को एकजुट करें।<br><br>सादर,<br><strong>राजेंद्र कुशवाह (राष्ट्रीय कोषाध्यक्ष)</strong><br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "male", image: "images/Raj.png", phone: "+91 98765 43003", email: "rajendra@mauryamahasabha.org"},
+  {id: 4, name: "सुश्री दीप्ति मोर्य", fatherName: "श्री पारस नाथ मोर्य जी", place: "फरीदाबाद (हरियाणा)", position: "राष्ट्रीय उपाध्यक्ष", bio: `सम्राट अशोक के वंशजों, नमो बुद्धाय<br><br>हम उस महान परंपरा के उत्तराधिकारी हैं जिसने विश्व को न्याय, एकता, शांति और सुशासन का मार्ग दिखाया। चंद्रगुप्त मौर्य का नेतृत्व, आचार्य चाणक्य की दूरदृष्टि और सम्राट अशोक मौर्य महान की मानवीय सोच हमारी पहचान है। आज आवश्यकता इस बात की है कि हम उसी गौरव को फिर से जीवित करें — पर यह तभी संभव है, जब पूरा समाज एक स्वर, एक विचार और एक दिशा में आगे बढ़े।<br><br>आज का समय संगठन, शिक्षा और जनभागीदारी का है। समाज तभी आगे बढ़ता है जब बुढ़ापा अनुभव देता है, युवा शक्ति चलाती है और महिला शक्ति समाज को संवारती है। हमें हर वर्ग को साथ जोड़कर, मतभेदों से ऊपर उठकर, एक मजबूत सामाजिक संरचना खड़ी करनी होगी।<br><br>एक राष्ट्रीय उपाध्यक्ष होने के नाते मैं पूरे देश के मौर्य, शाक्य, कुशवाह, सैनी समाज से आग्रह करती हूँ —<br><ul><li>संगठन को परिवार की तरह सम्मान दें, पद को जिम्मेदारी की तरह निभाएँ</li><li>युवा, महिला और बुद्धिजीवियों की भागीदारी बढ़ाएँ</li><li>हर गाँव, हर जिले में सामाजिक जागरूकता और शिक्षा का अभियान चलाएँ</li><li>एक-दूसरे की सहायता को कर्तव्य समझें, विकल्प नहीं</li><li>बिखराव नहीं — संवाद, सहयोग और सामूहिक निर्णय पर भरोसा रखें</li></ul>याद रखें, किसी भी समाज की प्रगति नारे से नहीं, निष्ठा, नीयत और निरंतरता से होती है। यदि हर मौर्य परिवार एक संकल्प ले कि “मुझसे समाज मजबूत हो”, तो आने वाली पीढ़ियाँ एक नए, स्वाभिमानी और सशक्त मौर्य समाज की गवाह बनेंगी।<br><br>आइए, एकजुटता की मशाल जलाएँ और यह संदेश हर घर तक पहुँचाएँ—<br><strong>“शिक्षित, संगठित और सशक्त मौर्य समाज”</strong><br><br>जय सम्राट अशोक | जय भारत | जय मौर्य समाज<br><br>दीप्ति मौर्य (राष्ट्रीय उपाध्यक्ष)<br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "female", image: "images/DeepthiMaurya.jpeg", phone: "+91 98765 43004", email: "deepti@mauryamahasabha.org"},
+  {id: 5, name: "श्री शैलेन्द्र सैनी", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: "समाज सेवा और संगठनात्मक कार्यों में समर्पित।", gender: "male", image: null, phone: "+91 98765 43005", email: "shailendra.saini@mauryamahasabha.org"},
+  {id: 6, name: "श्री प्रदीप कुशवाहा", fatherName: "श्री", place: "कानपुर (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: `प्रिय बंधुओं एवं बहनों,<br>नमो बुद्धाय<br><br>हमारा समाज सदियों से संस्कृति, ज्ञान और साहस का प्रतीक रहा है। आज के बदलते समय में हमें अपनी पहचान, अपने मूल्यों और परंपराओं को और मजबूत करने की आवश्यकता है। समाज का हर सदस्य इस मिशन में अहम योगदान कर सकता है।<br><br>मैं आप सभी से आग्रह करता हूँ कि आइए, हम एकजुट होकर अपने समाज के विकास, शिक्षा, और कल्याण के कार्यों में सक्रिय भूमिका निभाएँ। युवा शक्ति, अनुभवी मार्गदर्शन और समाज की एकता ही हमारे उज्ज्वल भविष्य की कुंजी है।<br><br>समाज में एकता और सहयोग की भावना को बढ़ावा देना हमारी जिम्मेदारी है। आइए, हम मिलकर हर क्षेत्र में अपने समाज को नई ऊँचाइयों तक पहुँचाएँ। आपकी भागीदारी और योगदान से ही मौर्य समाज और भी सशक्त और गौरवपूर्ण बनेगा।<br><br>एकजुटता में शक्ति है, सहयोग में समृद्धि है। आइए, हम सब अखिल भारतीय मौर्य महासभा से जुड़कर समाज को आगे बढ़ाएँ।<br><br>प्रदीप कुशवाह (राष्ट्रीय उपाध्यक्ष)<br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "male", image: "images/PradeedKushwaha.jpeg", phone: "+91 98765 43006", email: "pradeep.kushwaha@mauryamahasabha.org"},
+  {id: 7, name: "श्री मनोज शाक्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: `आइए, हम सभी एकजुट होकर समाज के उत्थान के लिए काम करें। अखिल भारतीय मौर्य महासभा के साथ जुड़कर हम अपने समाज को मजबूत और समृद्ध बना सकते हैं। आइए, हम अपने मतभेदों को भूलकर समाज के हित में काम करें और एक उज्ज्वल भविष्य की दिशा में कदम बढ़ाएं।<br><br>धन्यवाद,<br>मनोज शाक्य (राष्ट्रीय उपाध्यक्ष)<br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "male", image: null, phone: "+91 98765 43007", email: "manoj.shakya@mauryamahasabha.org"},
+  {id: 8, name: "श्री वीरेंद्र सैनी (साहनी)", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: `प्रिय समाज के सदस्यों,<br><br>हमारा समाज सदियों से समानता, शिक्षा और सामाजिक न्याय के सिद्धांतों पर विश्वास रखता आया है। हमारे पूर्वजों ने कठिन परिस्थितियों में भी अपने अधिकारों, सम्मान और गरिमा के लिए संघर्ष किया और हमें एक गौरवपूर्ण विरासत दी। आज हमारी जिम्मेदारी है कि हम उस विरासत को संजोएँ और समाज को और मजबूत बनाएं।<br><br>समाज की सबसे बड़ी शक्ति उसकी एकजुटता, सहयोग और आपसी समझ में निहित है। आज हम जिस समय में जी रहे हैं, उसमें हमारे सामने कई सामाजिक, आर्थिक और शैक्षिक चुनौतियाँ हैं। इन्हें केवल साथ मिलकर, समाज के हर सदस्य की भागीदारी से ही हल किया जा सकता है।<br><br><strong>आइए, हम सब मिलकर:</strong><ul><li>शिक्षा और जागरूकता को बढ़ावा दें, ताकि हमारे युवा समाज में सही दिशा में अग्रसर हों।</li><li>समान अवसर और सामाजिक न्याय के लिए एक-दूसरे का समर्थन करें।</li><li>अपने मतभेदों को भुलाकर एकता और भाईचारे का संदेश फैलाएँ।</li></ul>जब हम एकजुट होंगे, तभी हम समाज के हर क्षेत्र में सम्मान, प्रगति और सशक्तिकरण सुनिश्चित कर सकते हैं। हमें यह याद रखना होगा कि समाज का हर सदस्य इस ताकत का हिस्सा है। हमारा उद्देश्य केवल अपने व्यक्तिगत हितों की पूर्ति नहीं, बल्कि पूरे समाज का गौरव और उत्थान होना चाहिए।<br><br>आइए, हम अखिल भारतीय मौर्य महासभा से जुड़कर समाज के हर व्यक्ति के लिए शिक्षा, सम्मान और अवसर सुनिश्चित करें और ज्योतिबा फुले – सावित्रीबाई फुले के आदर्शों को साकार करें। एक सशक्त, जागरूक और गौरवपूर्ण समाज की नींव हम सब मिलकर रख सकते हैं।<br><br>वीरेंद्र सैनी &quot;साहनी&quot; (राष्ट्रीय उपाध्यक्ष)<br>अखिल भारतीय मौर्य महासभा®️<br>(मौर्य, शाक्य, कुशवाह, सैनी की प्रतिनिधि महासभा)`, gender: "male", image: "images/VirendraSaini.jpeg", phone: "+91 98765 43008", email: "harish.saini@mauryamahasabha.org"},
+  {id: 9, name: "श्री प्रदीप मोर्य", fatherName: "श्री", place: "बुंदेलखंड (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: "जन-आंदोलन और समाज सेवा में सक्रिय।", gender: "male", image: "images/PradeepMaurya.jpeg", phone: "+91 98765 43009", email: "pradeep.maurya@mauryamahasabha.org"},
+  {id: 10, name: "श्री श्याम सुंदर मोर्य", fatherName: "श्री", place: "बरेली (उ.प्र.)", position: "राष्ट्रीय उपाध्यक्ष", bio: "अनुभवी समाजसेवी और प्रेरक वक्ता।", gender: "male", image: null, phone: "+91 98765 43010", email: "shyam.maurya@mauryamahasabha.org"},
+  {id: 11, name: "श्री तरकश सैनी", fatherName: "श्री", place: "दिल्ली", position: "राष्ट्रीय सचिव", bio: "प्रशासन और योजनाओं के निष्पादन में दक्ष।", gender: "male", image: null, phone: "+91 98765 43011", email: "tarkesh.saini@mauryamahasabha.org"},
+  {id: 12, name: "श्री दीपक मोर्य", fatherName: "श्री", place: "हापुड़ (उ.प्र.)", position: "राष्ट्रीय सचिव", bio: "संगठन की मजबूती और कार्ययोजना में योगदान।", gender: "male", image: null, phone: "+91 98765 43012", email: "deepak.maurya@mauryamahasabha.org"},
+  {id: 13, name: "श्री शिवा मोर्यवंशी", fatherName: "श्री", place: "गौतमबुद्ध नगर (उ.प्र.)", position: "राष्ट्रीय मीडिया प्रभारी", bio: "मीडिया और संचार कार्यों में सक्रिय।", gender: "male", image: null, phone: "+91 98765 43013", email: "shiv.mauryavanshi@mauryamahasabha.org"},
+  {id: 14, name: "श्री एस.सी. मोर्य", fatherName: "श्री", place: "गौतमबुद्ध नगर (उ.प्र.)", position: "राष्ट्रीय मीडिया प्रभारी", bio: "संगठन की मीडिया रणनीति में विशेषज्ञ।", gender: "male", image: null, phone: "+91 98765 43014", email: "sc.maurya@mauryamahasabha.org"},
+  {id: 15, name: "श्री रामविलास मोर्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "राष्ट्रीय सलाहकार", bio: "अनुभवी सलाहकार और संगठन मार्गदर्शक।", gender: "male", image: null, phone: "+91 98765 43015", email: "ramvilas.maurya@mauryamahasabha.org"},
+  {id: 16, name: "श्री सुरेश चन्द्र मोर्य", fatherName: "श्री", place: "गौतमबुद्ध नगर (उ.प्र.)", position: "राष्ट्रीय सलाहकार", bio: "नीतिगत सलाह और संगठनात्मक योगदान।", gender: "male", image: null, phone: "+91 98765 43016", email: "suresh.maurya@mauryamahasabha.org"},
+  {id: 17, name: "श्री प्रमोद मोर्य", fatherName: "श्री", place: "लखनऊ (उ.प्र.)", position: "राष्ट्रीय सलाहकार", bio: "समाजसेवा और संगठन परामर्शदाता।", gender: "male", image: null, phone: "+91 98765 43017", email: "pramod.maurya@mauryamahasabha.org"},
+  {id: 18, name: "श्री राम अखिलेश मोर्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "रा. कार्यकारिणी सदस्य", bio: "संगठन की राष्ट्रीय कार्यकारिणी में सक्रिय।", gender: "male", image: null, phone: "+91 98765 43018", email: "ramakhilesh.maurya@mauryamahasabha.org"},
+  {id: 19, name: "श्री सी.एल. मोर्य", fatherName: "श्री", place: "दिल्ली", position: "रा. कार्यकारिणी सदस्य", bio: "सक्रिय कार्यकारिणी सदस्य और संगठन से जुड़े।", gender: "male", image: null, phone: "+91 98765 43019", email: "cl.maurya@mauryamahasabha.org"},
+  {id: 20, name: "श्री राजेन्द्र मोर्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "रा. कार्यकारिणी सदस्य", bio: "राष्ट्रीय कार्यकारिणी में योगदान।", gender: "male", image: null, phone: "+91 98765 43020", email: "rajendra.maurya@mauryamahasabha.org"},
+  {id: 21, name: "श्री देवेंद्र शाक्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "रा. कार्यकारिणी सदस्य", bio: "संगठनात्मक सहयोग और रणनीति।", gender: "male", image: null, phone: "+91 98765 43021", email: "devendra.shakya@mauryamahasabha.org"},
+  {id: 22, name: "श्री सचिन मोर्य", fatherName: "श्री", place: "गाज़ियाबाद (उ.प्र.)", position: "रा. कार्यकारिणी सदस्य", bio: "कल्याणकारी कार्यक्रमों में योगदान।", gender: "male", image: null, phone: "+91 98765 43022", email: "sachin.maurya@mauryamahasabha.org"},
+  {id: 23, name: "श्री विजय मोर्य", fatherName: "श्री छोटे लाल मोर्य जी", place: "फरीदाबाद (हरियाणा)", position: "रा. कार्यकारिणी सदस्य", bio: "सामाजिक उत्थान में सक्रिय।", gender: "male", image: null, phone: "+91 98765 43023", email: "vijay.maurya@mauryamahasabha.org"}
+];
+
 
     // Fallback images if custom images don't exist
     function getMemberImage(member) {
@@ -188,6 +196,25 @@
         }
         return `https://randomuser.me/api/portraits/${member.gender}/${member.id + 10}.jpg`;
     }
+
+    function showMemberBio(memberId) {
+        const member = members.find(m => m.id === memberId);
+        if (!member) return;
+
+        const modalElement = document.getElementById('memberBioModal');
+        const modalTitle = document.getElementById('memberBioModalLabel');
+        const modalBody = document.getElementById('memberBioModalBody');
+
+        modalTitle.textContent = member.name;
+        modalBody.innerHTML = member.bio && member.bio.toString().trim() !== ''
+            ? member.bio
+            : 'जीवनी उपलब्ध नहीं है।';
+
+        const modalInstance = bootstrap.Modal.getOrCreateInstance(modalElement);
+        modalInstance.show();
+    }
+
+    window.showMemberBio = showMemberBio;
 
     // Configuration
     const membersPerPage = 8;
@@ -212,9 +239,11 @@
             // Generate a default image URL with better styling
             const defaultImage = `https://ui-avatars.com/api/?name=${encodeURIComponent(member.name)}&background=6a11cb&color=fff&size=256&bold=true&font-size=0.33`;
             const memberImage = member.image || defaultImage;
-            
-            // Truncate bio if it's too long
-            const truncatedBio = member.bio.length > 80 ? member.bio.substring(0, 80) + '...' : member.bio;
+            const hasBio = member.bio && member.bio.toString().trim() !== '';
+            const bioButton = hasBio ? `
+                                <button type="button" class="btn" onclick="showMemberBio(${member.id})" aria-label="जीवनी देखें" title="जीवनी देखें">
+                                    <i class="fas fa-book-open"></i>
+                                </button>` : '';
             
             return `
                 <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4" data-aos="fade-up" data-aos-delay="${(member.id % 8) * 100}">
@@ -222,7 +251,7 @@
                         <div class="member-img-container">
                             <img src="${memberImage}" class="member-img" alt="${member.name}" onerror="this.onerror=null;this.src='${defaultImage}'">
                             <div class="member-bio-overlay">
-                                <span>${member.bio.substring(0, 150)}${member.bio.length > 150 ? '...' : ''}</span>
+                                <span>पिता का नाम: ${member.fatherName || '-'}<br>स्थान: ${member.place || '-'}</span>
                             </div>
                         </div>
                         <div class="member-details">
@@ -231,6 +260,7 @@
                             <div class="member-contact">
                                 <a href="tel:${member.phone.replace(/\s+/g, '')}" class="btn"><i class="fas fa-phone"></i></a>
                                 <a href="mailto:${member.email}" class="btn"><i class="fas fa-envelope"></i></a>
+                                ${bioButton}
                             </div>
                         </div>
                     </div>
@@ -307,5 +337,18 @@
         displayMembers();
     });
     </script>
+    
+    <!-- Member Bio Modal -->
+    <div class="modal fade" id="memberBioModal" tabindex="-1" aria-labelledby="memberBioModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="memberBioModalLabel">Member Bio</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" id="memberBioModalBody"></div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

@@ -1,0 +1,207 @@
+
+
+/* Featured Post */
+.featured-post {
+    background: var(--glass-bg);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow-md);
+    border: var(--glass-border);
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+.featured-video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    overflow: hidden;
+    border-radius: var(--card-radius);
+}
+
+.featured-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: var(--card-radius);
+}
+
+.featured-post img {
+    border-radius: var(--card-radius);
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.featured-content {
+    padding: 2rem;
+}
+
+.featured-content h2 {
+    color: var(--blue);
+    margin: 1rem 0;
+}
+
+/* Blog Cards */
+.blog-card {
+    background: var(--white);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    height: 100%;
+    transition: var(--transition-smooth);
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.blog-card .carousel-item img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Custom carousel controls for blog cards */
+.blog-card .carousel-control-prev,
+.blog-card .carousel-control-next {
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.blog-card:hover .carousel-control-prev,
+.blog-card:hover .carousel-control-next {
+    opacity: 1;
+}
+
+.blog-card .carousel-control-prev {
+    left: 10px;
+}
+
+.blog-card .carousel-control-next {
+    right: 10px;
+}
+
+.blog-card .carousel-control-prev-icon,
+.blog-card .carousel-control-next-icon {
+    width: 15px;
+    height: 15px;
+    filter: invert(1) grayscale(100);
+}
+
+/* Indicator dots for carousel */
+.blog-card .carousel-indicators {
+    margin-bottom: 0;
+    bottom: 10px;
+}
+
+.blog-card .carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--white);
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.blog-card .carousel-indicators .active {
+    opacity: 1;
+}
+
+.blog-card .card-body {
+    padding: 1.5rem;
+}
+
+.blog-card .card-title {
+    color: var(--blue);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.blog-card .text-muted {
+    font-size: 0.9rem;
+}
+
+.blog-card .btn-outline-primary {
+    border-color: var(--saffron);
+    color: var(--saffron);
+}
+
+.blog-card .btn-outline-primary:hover {
+    background: var(--saffron);
+    color: var(--white);
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .featured-post img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .blog-hero {
+        padding: 2rem 0;
+    }
+    
+    .featured-content {
+        padding: 1.5rem;
+    }
+    
+    .blog-card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featured-post img {
+        height: 250px;
+    }
+    
+    .blog-card {
+        margin-bottom: 1.5rem;
+    }
+}
